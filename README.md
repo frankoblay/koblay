@@ -1,3 +1,3 @@
 # koblay this is my bio
-i am learning git
+i am learning github today
 commit
